@@ -2,7 +2,7 @@
 
 1、检查jdk是否安装
 rpm -qa |grep jdk
-#2、卸载jdk
+2、卸载jdk
 sudo yum remove XXX
 3、赋予权限
 sudo chmod 777 jdk-7u80-linux-x64.rpm
